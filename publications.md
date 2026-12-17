@@ -11,7 +11,7 @@ Preprints
  
  
  
- * Roy, S.  and __Xu, J.__  Latent Mechanistic Gaussian Processes for Partially Observed Stochastic Epidemics. ( **ENAR 2027 Distinguished Student Paper Award, 2027 **}
+ * Roy, S.  and __Xu, J.__  Latent Mechanistic Gaussian Processes for Partially Observed Stochastic Epidemics. ( **ENAR 2027 Distinguished Student Paper Award**}
  
  *  Vincent, S.  Lange, K. and __Xu, J.__  A Majorization-Minimization Algorithm for Clustering under the L2E Criterion. [Link](https://arxiv.org/pdf/2611.36817v1)
 

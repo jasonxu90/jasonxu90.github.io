@@ -5,7 +5,7 @@
 
 * BIOSTAT 236: Longitudinal Data, Fall 2025, Fall 2026.
 
-* BIOSTAT 285: Advanced Topics: Machine Learning and Deep Learning, Winter 2026.
+* BIOSTAT 285: Advanced Topics: Machine Learning and Deep Learning, Winter 2026, Spring 2027.
 
 * STAT 642: Time Series and Dynamic Models, Fall 2024.
 
