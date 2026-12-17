@@ -36,12 +36,12 @@ Student Mentoring
 * Anela Wang, PhD student
 * Sylvia Vincent, PhD student
 * Suchismita Roy, PhD candidate
-* Sam Rosen, PhD Statistical Science
+* Sam Rosen, PhD Statistical Science (_Quant, Goldman Sachs_)
 * Rick Presman, PhD Statistical Science (_Quant, Belvedere Trading_)
 * Min Chen, MS (_PhD Statistics, University of Texas Austin_)
 * Raphael Morsomme, PhD (_Mathematical Statistician, FDA_)
 * Aihua Li, MS (_PhD Statistical Science, Duke University_)
-* Achal Awasthi, PhD Biostatistics (_Incyte_)
+* Achal Awasthi, PhD Biostatistics (_Incyte Biopharmaceuticals_)
 * Haoyu Jiang, MS (_PhD Statistics, University of Illinois Urbana-Champaign_)
 * Jenny Huang, undergraduate (_PhD EECS, Massachusetts Institute of Technology_)
 * Adithya Vellal, undergraduate (_Machine learning engineer, Abnormal Security_)

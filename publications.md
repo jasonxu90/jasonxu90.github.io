@@ -9,21 +9,26 @@ Preprints
 -------
  (__\*__ _denotes equal contribution_)
  
+ 
+ 
+ * Roy, S.  and __Xu, J.__  Latent Mechanistic Gaussian Processes for Partially Observed Stochastic Epidemics. ( **ENAR 2027 Distinguished Student Paper Award, 2027 **}
+ 
+ *  Vincent, S.  Lange, K. and __Xu, J.__  A Majorization-Minimization Algorithm for Clustering under the L2E Criterion. [Link](https://arxiv.org/pdf/2611.36817v1)
+
  * Rosen, S. and __Xu, J.__ Affinity Graph Connectivity in Convex Clustering. [Link](https://arxiv.org/pdf/2605.24673)
  
- * Holloway, S. T., Morsomme, R., Germann, S., __Xu, J.__ , Etzioni, R. B., Bulliard, J-L., Ryser, M. D. Estimation of Breast Cancer Overdiagnosis in a Swiss Breast Screening Cohort.
+ * Holloway, S. T., Morsomme, R., Germann, S., __Xu, J.__ , Etzioni, R. B., Bulliard, J-L., Ryser, M. D. Individual-level Estimates of Breast Cancer Overdiagnosis in a Swiss Breast Screening Cohort.
  
  * Duan, L., Wang, Y. and __Xu, J.__ Bayesian Distance-to-Set Models. [Link](https://arxiv.org/abs/2604.10178)
  
- * Roy, S., Fisher, A. and __Xu, J.__ Marginal Likelihood Inference for Fitting Dynamical Survival Analysis Models to Epidemic Count Data. [Link](https://arxiv.org/abs/2602.04855)
+ * Roy, S., Fisher, A. and __Xu, J.__ Marginal Likelihood Inference for Fitting Dynamical Survival Analysis Models to Epidemic Count Data. [Link](https://arxiv.org/abs/2602.04855) (**IISA Student Paper
+Competition Travel Award**)
  
  * Rosen, S. Chi, E. C. and __Xu, J.__ Biconvex Biclustering. [Link](https://arxiv.org/abs/2604.03936)
  
  * Zheng, C., Yang, Y., __Xu, J.__ and Duan, L.  Gradient-bridged posterior: Bayesian inference for models with implicit functions. [Link](https://arxiv.org/abs/2503.11637)
 
 * Li, A., Tokdar, S. and __Xu, J__. A Bayesian decision-theoretic approach to sparse estimation. [Link](https://arxiv.org/abs/2502.00126)
-
- * Morsomme, R., Halloway, S., Ryser, M.\* and __Xu, J__\*. A Bayesian approach for fitting semi-Markov mixture models of cancer latency to individual-level screens. [Link](https://arxiv.org/abs/2408.14625)
 
 * Zheng, C., Dilma, E., __Xu, J.__ and Duan, L. The bridged posterior: optimization, profile likelihood and a new approach to generalized Bayes. [Link](https://arxiv.org/abs/2403.00968)
  
@@ -38,6 +43,8 @@ Thesis
 Publications 
 -------
  (__\*__ _denotes equal contribution_)
+ 
+  * Morsomme, R., Halloway, S., Ryser, M.\* and __Xu, J__\* (2026). A Bayesian approach for fitting semi-Markov mixture models of cancer latency to individual-level screens. _Statistics in Medicine_. [Link](https://arxiv.org/abs/2408.14625)
  
   * Rosen, S. and __Xu, J.__ (2026). Constrained Weighted Bayesian Bootstrap. _Uncertainty in Artificial Intelligence (UAI)_. [Link](https://arxiv.org/pdf/2606.04237)
  
