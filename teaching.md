@@ -49,10 +49,10 @@ Student Mentoring
 * Mishek Thapa, undergraduate (_Medical School, University of California Los Angeles_)
 * Saptarshi Chakraborty, Visiting MS (_Assistant Professor of Statistics, University of Michigan_)
 * Medha Agarwal, Visiting MS (_PhD Statistics, University of Washington_)
-* Debolina Paul, Visiting MS (_PhD Statistics, Stanford University_)
+* Debolina Paul, Visiting MS (_PhD Statistics and Machine Learning, Oxford University_)
 * Zhiyue Zhang, Visiting MS (_PhD Applied Math and Statistics, Johns Hopkins_)
-* Jelena Trisovic, undergraduate RIPS research program at UCLA IPAM (_MS Electrical Engineering/AI Center PhD Fellow, ETH Zurich_)
-* Collin Cademartori, RIPS IPAM (_PhD Statistics, Columbia University_)
+* Jelena Trisovic, undergraduate RIPS research program at UCLA IPAM (_PhD Fellow, AI Center ETH Zurich_)
+* Collin Cademartori, RIPS IPAM (_Assistant Professor of Statistical Science, Wake Forest University_)
 * Xi Chen, RIPS IPAM  (_PhD Computer Science, Columbia University_)
 * Alistair Letcher, RIPS IPAM (_MSc Mathematical Sciences, Oxford_)
 
